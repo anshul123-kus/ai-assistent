@@ -1,6 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Jarvis AI</string>
-    <string name="accessibility_service_label">Jarvis Auto-Action Helper</string>
-    <string name="accessibility_service_description">Helps Jarvis send WhatsApp messages hands-free and perform quick system actions like screenshots when you ask by voice.</string>
+    <string name="app_name">LOIRA AI</string>
+    <string name="accessibility_service_label">HEY LOIRA</string>
+    <string name="accessibility_service_description">Helps your assistant send WhatsApp messages hands-free and perform quick system actions like screenshots when you ask by voice.</string>
 </resources>
